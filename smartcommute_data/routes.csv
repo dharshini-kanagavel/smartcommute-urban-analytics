@@ -1,0 +1,11 @@
+route_id,route_name,zone,distance_km,num_stops
+R001,City Center - Airport,A,16.2,10
+R002,North Hub - South Mall,A,33.5,9
+R003,East Park - West Station,B,27.0,6
+R004,University - Tech Park,B,23.0,12
+R005,Old Town - New Market,C,9.7,16
+R006,Harbor - Hill Top,C,9.7,18
+R007,Stadium - Central Park,A,6.7,10
+R008,Hospital - Railway Station,B,31.0,6
+R009,School Zone - Industrial Area,C,23.0,16
+R010,Lake View - Downtown,A,26.2,9
