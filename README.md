@@ -33,6 +33,11 @@ across 2,000+ trips and 10 routes.
 ```
 smartcommute-urban-analytics/
 │
+├── assets/
+│   ├── KPI summary page.png
+│   ├── Route analysis.png
+│   └── Driver performance.png
+│
 ├── smartcommute_data/
 │   ├── trips.csv          → 2,000 trip records
 │   ├── routes.csv         → 10 bus routes
@@ -81,6 +86,22 @@ Wrote 5 advanced SQL queries covering:
 - **Page 2 — Route Analysis:** Passenger trends, trip volume over time, zone split, weather filter
 - **Page 3 — Driver Performance:** Driver stats table, top drivers by rating, complaints breakdown, shift slicer
 - Star Schema data model connecting trips → routes, drivers, feedback
+
+---
+
+## 🖼️ Dashboard Screenshots
+
+**Page 1 — KPI Summary**
+
+![KPI Summary Page](assets/KPI%20summary%20page.png)
+
+**Page 2 — Route Analysis**
+
+![Route Analysis](assets/Route%20analysis.png)
+
+**Page 3 — Driver Performance**
+
+![Driver Performance](assets/Driver%20performance.png)
 
 ---
 
